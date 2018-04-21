@@ -82,3 +82,34 @@ The `blowfish_init?` function seems to mess with the [hex digit of pi](https://w
  - `r30 = r3  (0x93380160)`
  - `r31 = r4  (0x90abfeb0)` decrypted buffer?
  - `r29 = r5  (0x00000015)` decrypted buffer size?
+
+## Keys Transformation
+### Encrypted Keys
+ - **Key 1**:  `66077c20 b653929b ae5f8991 922d3f00`
+ - **Key 2**:  `19b35d95 23d9d6d0 fc519914 fa3bc706`
+ - **0x90a636f0**:  `RecvFrom` Buffer 
+ - **0x90ac2910**:  Copied `RecvFrom` buffer (used in `do_blowfish`?)
+
+## Decrypt Key 
+```C
+// @0x80d0895c:  do_blowfish_decrypt_key(this?, encrypted_key?, size?)
+// In do_blowfish: @0x80d0f260
+// encrypted_key = 003f2d92 91895fae 9b9253b6 207c0766
+do_blowfish_decrypt_key(0x934efb20, 0x80fa5dd8, 0x0000000f)
+```
+```C
+// In do_blowfish: @0x80d0f69c
+// encrypted_key = 06c73bfa 149951fc d0d6d923 955db319
+do_blowfish_decrypt_key(0x934efb20, 0x80fa5d58, 0x0000000f)
+```
+
+## Blowfish Init
+```C
+// @0x80d36308:  blowfish_init(this?, transformed_key?, size?)
+// In do_blowfish:  @0x80d0f3e4
+blowfish_init(0x909eb7a0, 0x80fa5c90 /*8d083f55 5fe86cc0 77cfcaf3 77cfcaf3*/, 0x10)
+```
+```C
+// In do_blowfish:  @0x80d0f820
+blowfish_init(0x909ea758, 0x80fa5c70 /*77cfcaf3 2fd4bafe 878c5656 82307100*/, 0x10)
+```
