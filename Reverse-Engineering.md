@@ -90,7 +90,7 @@ The `blowfish_init?` function seems to mess with the [hex digit of pi](https://w
  - **0x90a636f0**:  `RecvFrom` Buffer 
  - **0x90ac2910**:  Copied `RecvFrom` buffer (used in `do_blowfish`?)
 
-## Decrypt Key 
+### Decrypt Key 
 ```C
 // @0x80d0895c:  do_blowfish_decrypt_key(this?, encrypted_key?, size?)
 // In do_blowfish: @0x80d0f260
@@ -103,7 +103,7 @@ do_blowfish_decrypt_key(0x934efb20, 0x80fa5dd8, 0x0000000f)
 do_blowfish_decrypt_key(0x934efb20, 0x80fa5d58, 0x0000000f)
 ```
 
-## Blowfish Init
+### Blowfish Init
 ```C
 // @0x80d36308:  blowfish_init(this?, transformed_key?, size?)
 // In do_blowfish:  @0x80d0f3e4
