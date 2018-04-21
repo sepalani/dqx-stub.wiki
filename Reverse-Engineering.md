@@ -113,3 +113,16 @@ blowfish_init(0x909eb7a0, 0x80fa5c90 /*8d083f55 5fe86cc0 77cfcaf3 77cfcaf3*/, 0x
 // In do_blowfish:  @0x80d0f820
 blowfish_init(0x909ea758, 0x80fa5c70 /*77cfcaf3 2fd4bafe 878c5656 82307100*/, 0x10)
 ```
+
+### Memory states
+#### do_blowfish
+ - [Registers](https://user-images.githubusercontent.com/7890055/39089521-f5dc8ca6-45d9-11e8-8e71-9e6f3d337cf2.png)
+ - [RAM dump](https://github.com/sepalani/dqx-stub/files/1935070/do_blowfish.ram.zip) (Address: 0x80000000)
+ - [ARAM dump](https://github.com/sepalani/dqx-stub/files/1935069/do_blowfish.aram.zip) (Address: 0x90000000)
+ - [Dolphin 5.0-6948 savestate](https://github.com/sepalani/dqx-stub/files/1935071/do_blowfish.zip)
+
+#### do_blowfish_decrypt_key
+ - [Registers](https://user-images.githubusercontent.com/7890055/39089522-f6e4668c-45d9-11e8-9f99-6ebadb9e215e.png)
+ - [RAM dump](https://github.com/sepalani/dqx-stub/files/1935073/do_blowfish_decrypt_key.ram.zip) (Address: 0x80000000)
+ - [ARAM dump](https://github.com/sepalani/dqx-stub/files/1935072/do_blowfish_decrypt_key.aram.zip) (Address: 0x90000000)
+ - [Dolphin 5.0-6948 savestate](https://github.com/sepalani/dqx-stub/files/1935074/do_blowfish_decrypt_key.zip)
