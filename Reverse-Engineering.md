@@ -14,7 +14,7 @@ c7 2e b3 4f
 
 ## Symbol Map
 This symbol map is only valid after the login screen has been reached due to relocated DOL/files. Symbols beginning with `do_` or ending with `?` were added by me and shouldn't be considered as accurate. The one starting with `zz_` are unknown ones, I replaced some of them with `zz_va_` when they're saving the FPR context since some logging functions use `va_arg` and they might be worth noticing.
- - [Symbol Map](https://github.com/sepalani/dqx-stub/files/1866488/S4MJGD.map.zip)
+ - [Symbol Map](https://github.com/sepalani/dqx-stub/files/1935051/S4MJGD.map.zip)
 
 The `extension2.dol` loaded with the entry point set at `0x80004050` has the following segment properties:
 
