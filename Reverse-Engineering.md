@@ -107,11 +107,11 @@ do_blowfish_decrypt_key(0x934efb20, 0x80fa5d58, 0x0000000f)
 ```C
 // @0x80d36308:  blowfish_init(this?, transformed_key?, size?)
 // In do_blowfish:  @0x80d0f3e4
-blowfish_init(0x909eb7a0, 0x80fa5c90 /*8d083f55 5fe86cc0 77cfcaf3 77cfcaf3*/, 0x10)
+blowfish_init(0x909eb7a0, 0x80fa5c90 /*8d083f55 5fe86cc0 77cfcaf3 f9d1cb00*/, 0x10)
 ```
 ```C
 // In do_blowfish:  @0x80d0f820
-blowfish_init(0x909ea758, 0x80fa5c70 /*77cfcaf3 2fd4bafe 878c5656 82307100*/, 0x10)
+blowfish_init(0x909ea758, 0x80fa5c70 /*7d314574 2fd4bafe 878c5656 82307100*/, 0x10)
 ```
 
 ### Memory states
